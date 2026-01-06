@@ -11,9 +11,6 @@ body {
     padding: 15px;
     background: #922428;
 }
-.header__container h2{
-    position: absolute;
-}
 #panel {
     display: flex;
     justify-content: center;
@@ -76,3 +73,4 @@ button:active {
     transform: translateY(0);
     pointer-events: auto;
 }
+
